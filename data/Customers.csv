@@ -1,0 +1,61 @@
+CustomerID,CustomerName,Segment,Region,State
+C001,Aarav Nair,Consumer,North,Delhi
+C002,Kavya Iyer,Home Office,South,Tamil Nadu
+C003,Aarav Sharma,Consumer,West,Maharashtra
+C004,Arjun Rao,Consumer,South,Tamil Nadu
+C005,Ananya Kumar,Home Office,West,Gujarat
+C006,Suresh Reddy,Home Office,North,Punjab
+C007,Karthik Reddy,Consumer,East,Odisha
+C008,Priya Singh,Consumer,North,Punjab
+C009,Meera Nair,Consumer,East,Odisha
+C010,Nikhil Singh,Consumer,North,Punjab
+C011,Meera Patel,Home Office,East,West Bengal
+C012,Rahul Patel,Corporate,North,Delhi
+C013,Lakshmi Iyer,Corporate,South,Karnataka
+C014,Rahul Das,Consumer,West,Gujarat
+C015,Ananya Nair,Home Office,East,West Bengal
+C016,Arjun Patel,Consumer,South,Karnataka
+C017,Karthik Mehta,Consumer,West,Gujarat
+C018,Ananya Sharma,Corporate,North,Punjab
+C019,Priya Patel,Home Office,East,Odisha
+C020,Rahul Kumar,Corporate,South,Karnataka
+C021,Karthik Reddy,Consumer,South,Karnataka
+C022,Nikhil Rao,Corporate,West,Gujarat
+C023,Rohan Mehta,Corporate,South,Tamil Nadu
+C024,Lakshmi Iyer,Consumer,North,Delhi
+C025,Meera Iyer,Corporate,West,Gujarat
+C026,Arjun Nair,Home Office,West,Maharashtra
+C027,Rahul Mehta,Corporate,North,Punjab
+C028,Karthik Singh,Consumer,North,Punjab
+C029,Kavya Nair,Home Office,North,Delhi
+C030,Lakshmi Nair,Home Office,North,Delhi
+C031,Divya Reddy,Home Office,South,Tamil Nadu
+C032,Sneha Sharma,Consumer,East,Odisha
+C033,Ananya Sharma,Consumer,East,West Bengal
+C034,Kavya Kumar,Consumer,North,Delhi
+C035,Rahul Kumar,Home Office,South,Tamil Nadu
+C036,Arjun Rao,Corporate,East,West Bengal
+C037,Kavya Nair,Corporate,South,Karnataka
+C038,Nikhil Mehta,Corporate,West,Maharashtra
+C039,Ananya Iyer,Corporate,South,Tamil Nadu
+C040,Meera Patel,Consumer,South,Tamil Nadu
+C041,Ananya Iyer,Consumer,North,Punjab
+C042,Arjun Patel,Corporate,North,Punjab
+C043,Arjun Reddy,Home Office,South,Karnataka
+C044,Suresh Kumar,Corporate,South,Tamil Nadu
+C045,Priya Singh,Corporate,North,Punjab
+C046,Sneha Sharma,Home Office,West,Maharashtra
+C047,Vikram Das,Consumer,North,Delhi
+C048,Ananya Mehta,Corporate,South,Tamil Nadu
+C049,Rohan Nair,Corporate,West,Maharashtra
+C050,Sneha Mehta,Consumer,North,Delhi
+C051,Priya Patel,Consumer,North,Punjab
+C052,Sneha Patel,Corporate,West,Maharashtra
+C053,Vikram Sharma,Corporate,South,Karnataka
+C054,Karthik Singh,Home Office,West,Gujarat
+C055,Ananya Nair,Consumer,South,Tamil Nadu
+C056,Kavya Das,Consumer,North,Delhi
+C057,Arjun Mehta,Consumer,West,Maharashtra
+C058,Lakshmi Reddy,Consumer,North,Delhi
+C059,Vikram Iyer,Home Office,South,Tamil Nadu
+C060,Meera Iyer,Corporate,North,Punjab

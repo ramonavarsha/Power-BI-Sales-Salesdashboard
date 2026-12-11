@@ -1,0 +1,21 @@
+ProductID,ProductName,Category,SubCategory,UnitPrice,UnitCost
+P001,Office Chair,Furniture,Chairs,180,120
+P002,Ergonomic Chair,Furniture,Chairs,320,230
+P003,Bookcase,Furniture,Bookcases,150,105
+P004,Standing Desk,Furniture,Tables,450,330
+P005,Conference Table,Furniture,Tables,600,470
+P006,Laptop,Technology,Computers,900,700
+P007,Monitor,Technology,Computers,260,190
+P008,Smartphone,Technology,Phones,700,540
+P009,Wireless Headset,Technology,Phones,90,60
+P010,Printer,Technology,Machines,280,210
+P011,Wireless Mouse,Technology,Accessories,25,15
+P012,USB Hub,Technology,Accessories,35,22
+P013,Copy Paper,Office Supplies,Paper,40,28
+P014,Notebook Pack,Office Supplies,Paper,18,11
+P015,Binder Set,Office Supplies,Binders,22,13
+P016,Stapler,Office Supplies,Fasteners,15,9
+P017,Marker Set,Office Supplies,Art,12,7
+P018,Storage Box,Office Supplies,Storage,45,30
+P019,Label Maker,Office Supplies,Labels,55,38
+P020,Desk Organizer,Office Supplies,Storage,28,17
